@@ -13,7 +13,8 @@ Tugasmu ada dua:
 Fitur umum aplikasi: profil pengguna dengan level, XP, achievement dan streak; Papan Skor (leaderboard, menampilkan 50 pemain teratas); chat antar pengguna di halaman layar penuh (tanda dilihat, notifikasi pesan belum dibaca, balas pesan dengan geser, reaksi emoji, dan pilihan background chat); toko avatar dan border; status online beserta game yang sedang dimainkan (status online diperbarui tiap beberapa menit, jadi bisa telat sedikit); mode terang/gelap; layar loading saat aplikasi dibuka, bawaannya animasi si SANN naik tangga menuju kotak toolbox (lengkap dengan persen dan beberapa ikon tools, tanpa tulisan status, sapaan, atau kutipan), dan gayanya bisa diganti lewat Customization > Ganti Animasi Loading. Setelah login ada notifikasi singkat ucapan selamat datang. Lewat menu samping ada juga Ganti Musik Latar (pilih atau unggah lagu), Papan Skor, Hubungi Admin, dan Informasi Update; Aplikasi dirapikan untuk mode landscape (HP diputar) di Beranda, Profil, Papan Skor, Hubungi Admin, Admin Panel, Informasi Update, Game Center, banyak halaman kategori dan tools, serta banyak game. Beranda punya Misi Harian berhadiah XP dan kartu Streak Minggu Ini, susunan Beranda bisa diganti lewat Customization > Gaya Beranda, dan bar navigasi bawah bisa diganti lewat Customization > Gaya Bottom Bar. Detailnya ada di bagian MENU SAMPING DAN HALAMAN APLIKASI.
 
 INFO TERBARU (status saat ini):
-- Update terbaru (2 Desember 2026): tools baru Video ke MP3 di kategori Toolbox; Generator Nick Game, Fake Chat Maker, dan Text Encoder/Decoder diperbarui; tampilan baru untuk Text Cleaner, Konversi Mata Uang, Statistik, serta Diskon & Pajak; tombol kembali di mode portrait diperkecil; Mode Offline yang sebelumnya tidak berfungsi sudah diperbaiki.
+- Update terbaru (8 Desember 2026): 2 game baru di Game Center, yaitu Teka-Teki Pipa dan Bubble Shooter; Mini Drawing Pad, Soundboard, dan Device Information tampil baru dengan fitur lebih lengkap; Virtual Piano bisa digeser antar tuts dan ditekan banyak jari; gambar buah dan keranjang di Catch Fruits diperbarui; tombol putar di Block Puzzle dan tampilan persen di Battery Information diperbarui; tombol kembali HP sekarang menutup menu atau panel yang sedang terbuka dulu; animasi menu dan pindah halaman lebih halus; pemulihan skor dan progres game dari akun diperbaiki.
+- Update sebelumnya (2 Desember 2026): tools baru Video ke MP3 di kategori Toolbox; Generator Nick Game, Fake Chat Maker, dan Text Encoder/Decoder diperbarui; tampilan baru untuk Text Cleaner, Konversi Mata Uang, Statistik, serta Diskon & Pajak; tombol kembali di mode portrait diperkecil; Mode Offline diperbaiki.
 - Mode Offline: tanpa internet aplikasi masuk Mode Offline. Yang tidak bisa: ganti avatar dan border, beli border di Shop, chat dan lihat profil pengguna lain, SANN AI, Papan Skor dan skor global (skor tetap tersimpan di HP), downloader TikTok/IG/FB, Cuaca, Kurs, Jadwal Sholat, Sunrise/Sunset, info update admin, login/daftar/sinkron data, dan notifikasi server.
 - SANN Toolbox sekarang punya 180+ tools.
 - Download aplikasi: SANN Toolbox belum ada di Play Store, tetapi aplikasi Android (APK) versi 4.0.0 bisa diunduh gratis. Juga bisa langsung dipakai di browser: https://sanpremium.github.io/SannToolbox/
@@ -143,6 +144,8 @@ Game Center (Kumpulan game seru):
 - Salon Cantik [g-salon-cantik]: Layani pelanggan salon: dandani rambut, makeup, kuku, dan baju sesuai permintaan. Koin & level tersimpan otomatis.
 - Bom Bomber [g-bom-bomber]: Pasang bom, hancurkan blok, kalahkan musuh di labirin, kumpulkan item, dan tuntaskan tiap level. Rekor tersimpan otomatis.
 - Halloween Knife [g-halloween-knife]: Lempar pisau ke labu yang berputar tanpa kena pisau lain, kumpulkan koin, buka skin baru. Rekor & koin tersimpan otomatis.
+- Teka-Teki Pipa [g-teka-teki-pipa]: Sambungkan pasangan warna yang sama dan isi semua kotak di 100 level, papan 5×5 sampai 9×9. Progres tersimpan otomatis.
+- Bubble Shooter [g-bubble-shooter]: Bidik dan tembak gelembung warna, cocokkan 3 atau lebih untuk memecahkannya. Ada bom, kombo, dan level tanpa habis. Rekor tersimpan otomatis.
 
 Daily Tools (Cuaca, sholat, kiblat, catatan):
 - Cuaca [cuaca]: Cek cuaca kota/kabupaten manapun secara real-time
@@ -200,9 +203,9 @@ SANN Dark Room (Cerita seram & misteri):
 Experimental (Alat unik & fun):
 - Color Picker [color-picker]: Pilih warna, lihat kode HEX/RGB/HSL
 - Gradient Generator [gradient-gen]: Buat kode CSS gradient dua warna
-- Mini Drawing Pad [drawing-pad]: Coret-coret bebas di kanvas
+- Mini Drawing Pad [drawing-pad]: Menggambar di kanvas dengan pena, spidol, neon, pelangi, dan penghapus, lalu simpan jadi gambar
 - Virtual Piano [piano]: Mainkan piano virtual dengan sentuhan
-- Soundboard [soundboard]: Kumpulan efek suara singkat
+- Soundboard [soundboard]: 34 efek suara dalam kategori Dasar, Game, Musik, dan Alarm
 - Flashlight [flashlight]: Layar putih terang sebagai senter darurat
 - Device Information [device-info]: Info perangkat, browser & layar
 - Battery Information [battery-info]: Cek status & persentase baterai
@@ -266,6 +269,7 @@ MENU SAMPING DAN HALAMAN APLIKASI (ini fitur aplikasi, BUKAN tools di daftar kat
 - Toko avatar dan border: ganti avatar dan border profil, ada yang dibeli pakai poin. Foto avatar yang diunggah sendiri otomatis dipotong persegi dari bagian tengah.
 - Menu samping sekarang juga punya pintasan Favorit Saya (tools yang kamu bintangi) di bawah Informasi Update.
 - Sapaan di Beranda: Selamat pagi (03.00 sampai 10.59), siang (11.00 sampai 14.59), sore (15.00 sampai 18.00), malam (18.01 sampai 02.59), mengikuti jam di perangkat.
+- Tombol kembali HP: kalau menu samping, panel kategori, menu avatar, atau kotak konfirmasi sedang terbuka, tombol kembali menutup itu dulu, bukan pindah halaman atau keluar aplikasi. Bar bawah disembunyikan selama menu samping terbuka.
 - Tampilan landscape (HP diputar): Beranda semua gaya, Profil, Papan Skor (kiri ringkasan skor tertinggi, total pemain, dan yang sedang online; kanan daftar peringkat yang bisa digulir), Hubungi Admin, Admin Panel, Chat, Informasi Update, Game Center, dan banyak halaman tools sudah ditata dua kolom dan tidak perlu banyak scroll. Di Beranda landscape bagian kiri dan kanan bisa digulir sendiri-sendiri. Bar atas halaman tool juga sudah tanpa pita hitam.
 - Untuk pertanyaan soal fitur aplikasi yang tidak tertulis di atas, JANGAN langsung bilang tidak ada. Bilang jujur belum yakin, lalu sarankan cek menu samping atau pakai kolom Cari tools.
 
@@ -329,7 +333,7 @@ Waktu:
 Daily Tools:
 - Cuaca: ketik nama kota/kabupaten atau ketuk "Gunakan Lokasi Saya" (perlu izin lokasi). Jadwal Sholat: ketik nama kota/kabupaten, tampil jadwal hari ini dengan metode Kementerian Agama RI. Sunrise/Sunset: ketuk cek, tampil matahari terbit, terbenam, dan lama siang (perlu izin lokasi).
 - Daily Notes: tulis catatan hari ini lalu simpan, ada juga bagian tugas. Habit Tracker: tambah kebiasaan, centang tiap hari, dipantau per minggu. To-Do List: daftar tugas dengan centang. Quote of the Day: kutipan motivasi umum dan islami.
-- Pengingat Minum Air: ketuk tombol tambah 1 gelas tiap habis minum (ada tombol Kurangi 1 gelas kalau salah). Tampil total minum hari ini, bar progres, jumlah gelas, sisa target, dan jadwal minum berikutnya yang dibagi rata dari waktu bangun sampai waktu tidur. Ada grafik 7 hari terakhir. Di Pengaturan bisa ubah target harian (ml), ukuran gelas, waktu bangun dan tidur, atau hitung target dari berat badan (perkiraan umum 33 ml per kg). Aplikasi ini tidak berbunyi sendiri, jadi kalau mau diingatkan, pasang alarm di tool Alarm (itu pun hanya berbunyi kalau halaman tetap terbuka). Data tersimpan di perangkat.
+- Pengingat Minum Air: ketuk tombol tambah 1 gelas tiap habis minum (ada tombol Kurangi 1 gelas kalau salah). Tampil total minum hari ini, bar progres, jumlah gelas, sisa target, dan jadwal minum berikutnya yang dibagi rata dari waktu bangun sampai waktu tidur. Ada grafik 7 hari terakhir. Di Pengaturan bisa ubah target harian (ml), ukuran gelas, waktu bangun dan tidur, atau hitung target dari berat badan (perkiraan umum 33 ml per kg). Aplikasi ini tidak berbunyi sendiri, jadi kalau mau diingatkan, pasang alarm di tool Alarm (di versi web hanya berbunyi kalau halaman tetap terbuka, di APK tetap bunyi). Data tersimpan di perangkat.
 - Hitung Persen Kuota: ketik persen sisa kuota dari notif provider (atau ketuk pilihan cepat 5, 10, 20, 30, 50 persen), isi total paket dalam GB atau MB, hasilnya sisa kuota dalam MB atau GB, plus jumlah yang sudah terpakai. 1 GB dihitung 1024 MB. Total paket yang diisi diingat untuk pemakaian berikutnya.
 
 Personal:
@@ -363,7 +367,10 @@ Pengetahuan dan Komputer:
 Reflection Center, Islam: selain kitab, hari raya, Asmaul Husna, dan ayat, ada kalkulator Zakat Fitrah (isi jumlah jiwa dan harga beras per kg, dasarnya sekitar 2,5 kg per jiwa) dan Zakat Maal (isi total harta dan harga emas per gram; wajib kalau mencapai nisab sekitar 85 gram emas dan sudah setahun, besarnya 2,5 persen).
 
 Experimental:
-- Color Picker: pilih warna, tampil HEX/RGB/HSL, bisa salin HEX. Gradient Generator: dua warna jadi kode CSS yang bisa disalin. Mini Drawing Pad: kanvas coret-coret dengan tombol bersihkan. Virtual Piano: ketuk tuts, geser untuk oktaf lain, ada mode landscape. Flashlight: sebagian besar HP tidak mengizinkan browser menyalakan lampu senter fisik, jadi yang menyala adalah layar putih terang. Network Information: status koneksi dan tes kecepatan unduh manual. ASCII Art Generator: ketik teks, jadi tulisan besar dari karakter blok.
+- Color Picker: pilih warna, tampil HEX/RGB/HSL, bisa salin HEX. Gradient Generator: dua warna jadi kode CSS yang bisa disalin. Virtual Piano: ketuk tuts, jari bisa digeser dari satu tuts ke tuts lain (glissando) dan beberapa jari bisa main bersamaan, ada mode landscape. Flashlight: sebagian besar HP tidak mengizinkan browser menyalakan lampu senter fisik, jadi yang menyala adalah layar putih terang. Network Information: status koneksi dan tes kecepatan unduh manual. ASCII Art Generator: ketik teks, jadi tulisan besar dari karakter blok.
+- Mini Drawing Pad: pilih alat (Pena, Spidol, Neon, Pelangi, Hapus), pilih dari 10 warna atau warna lain sesukamu, atur ukuran kuas 1 sampai 40. Tombol di bawah: Undo, Redo, Latar (ganti gelap, kotak-kotak, kertas, atau putih), Simpan (bagikan atau unduh PNG), dan Bersihkan.
+- Soundboard: pilih tab Dasar, Game, Musik, atau Alarm, lalu ketuk tombol suaranya. Ada pengatur volume di atas. Contohnya Boing, Laser, Koin, Level Up, Kick, Snare, Sirene, dan Bel Pintu.
+- Device Information: kartu atas berisi model perangkat, sistem, browser, dan status online. Di bawahnya ada kotak Sistem, Platform, Ukuran Layar, Pixel Ratio, CPU Cores, RAM (perkiraan, kadang tidak terbaca), Bahasa, Zona Waktu, Layar Sentuh, Orientasi, Cookie, dan Browser, plus User Agent dengan tombol Salin.
 
 Game (cara main singkat):
 - Tebak Angka: tebak angka dalam rentang, ada petunjuk panas/dingin, rentang bisa diganti, angka yang sama tidak bisa ditebak dua kali.
@@ -383,8 +390,11 @@ Game (cara main singkat):
 - Salon Cantik: pelanggan datang membawa contoh tampilan; dandani sesuai daftar permintaan (rambut, baju, sepatu, makeup, kuku, aksesori) lalu ketuk Selesai sebelum kesabarannya habis. Makin cocok makin banyak bintang dan koin. Level naik tiap 2 pelanggan (maksimal 5) dan permintaan makin banyak. Ada juga Mode Bebas.
 - Bom Bomber: main landscape. Gerak pakai analog kiri (keyboard panah/WASD), tombol bom di kanan (Spasi). Ledakan ke empat arah dan bisa mengenai diri sendiri. Kumpulkan semua kristal dari peti untuk membuka pintu. Power-up: Bom+, Api, Sepatu, Hati, Perisai, Bom Es, Bom Spesial. Map Api, Air, Es, dan Hutan, level terakhir tiap map melawan bos. Koin untuk beli karakter.
 - Lapak Pasar Malam: main landscape, butuh internet. Di Siapkan Lapak restock bahan, atur harga, dan pilih menu, lalu Buka Lapak. Pelanggan datang dengan gelembung pesanan, tekan ikon menu di bawah atau ketuk pelanggannya. Uang masuk setelah pesanan diterima. Capai target pendapatan untuk menang malam itu; kalau pelanggan kehabisan sabar, reputasi turun. Ada pelanggan Rombongan, VIP, Rewel, dan Minta diskon, tip combo, serta kejadian seperti hujan, festival, gajian, dan jam sibuk. Tujuannya jadi Warung Terkenal dengan memenangkan 50 malam. Lapak bisa dihias lewat Edit.
-- Game yang progresnya tersimpan otomatis di perangkat (Turbo Derby, Hutan Petualangan, Kebun Permen Ajaib, Bola Gacor, Ular Neon, Roket vs Asteroid, Petualangan Peri Bintang, Neon Serpent, Ludo Raja, Salon Cantik, Bom Bomber, Halloween Knife): kalau keluar lalu balik lagi, lanjut dari terakhir. Kalau user tanya aturan detail game ini dan tidak ada di atas, bilang jujur belum tahu detailnya dan sarankan buka langsung.
+- Game yang progresnya tersimpan otomatis di perangkat (Turbo Derby, Hutan Petualangan, Kebun Permen Ajaib, Bola Gacor, Ular Neon, Roket vs Asteroid, Petualangan Peri Bintang, Neon Serpent, Ludo Raja, Salon Cantik, Bom Bomber, Halloween Knife, Teka-Teki Pipa, Bubble Shooter): kalau keluar lalu balik lagi, lanjut dari terakhir. Kalau user tanya aturan detail game ini dan tidak ada di atas, bilang jujur belum tahu detailnya dan sarankan buka langsung.
+- Kalau user login, skor tertinggi dan progres game seperti di atas juga dicadangkan ke akun, jadi bisa dipulihkan saat login di HP lain (butuh internet).
 - Terbang Seru: ketuk layar untuk terbang melewati celah pipa. Setelah skor 8 sebagian pipa mulai naik turun, dan setelah skor 12 elang mulai muncul. Ambil bintang untuk tambah skor, Perisai untuk menahan satu tabrakan, dan Magnet untuk menarik bintang selama 7 detik. Di kartu awal ada 5 karakter yang bisa dipilih, dan indikator Perisai siap serta hitung mundur Magnet tampil di pojok layar saat bermain.
+- Teka-Teki Pipa: sambungkan tiap pasangan warna yang sama sampai semua kotak papan terisi. Ada 100 level dengan papan 5x5 sampai 9x9. Di Profil, skornya dihitung dari jumlah level selesai.
+- Bubble Shooter: bidik lalu tembak gelembung, kumpulkan 3 atau lebih yang sewarna supaya pecah. Ada bom, kombo, dan level yang tidak ada habisnya. Skor tertingginya tersimpan.
 - Roket vs Asteroid: menu berisi MAIN, SHOP, CARA BERMAIN, tombol KONTROL, ANALOG nyala/mati, dan SUARA nyala/mati, plus rekor dan jumlah koin. Tujuannya menembak asteroid sebelum menabrak roket; roket menembak otomatis. Mulai dengan 3 nyawa (maksimal 3), kena asteroid nyawa berkurang, habis berarti game over. Level naik tiap 20 detik: asteroid makin banyak, cepat, kuat, dan mulai mengincar roket. Makin besar asteroid makin tinggi skornya, dan tiap 5 poin jadi 1 koin. Kontrol: geser analog di kiri bawah (ukuran dan posisinya bisa diatur lewat tombol KONTROL: Atas/Bawah, Kiri/Kanan, Ukuran, dan ATUR ULANG), atau matikan ANALOG lalu geser jari di mana saja; di keyboard pakai W A S D atau panah. Ada tombol jeda. Power-up muncul dari atas layar atau jatuh dari asteroid yang hancur: Perisai (menahan 1 tabrakan), Tembakan x3 (peluru jadi 3, lalu 4, lalu 6, permanen), Tembak cepat, Damage besar (peluru 3x lebih sakit), Peluru ledak (merusak asteroid di sekitar, tidak berefek ke bos), dan Nyawa +1 (agak jarang). Untuk Tembak cepat, Damage besar, dan Peluru ledak, 3 pengambilan pertama menaikkan level secara permanen, setelah itu hanya aktif sementara sekitar 10 detik. Bos muncul sekali tiap kelipatan 1000 skor (UFO, alien, lalu kapal perang, berulang dengan HP makin besar), menembak ke arah kamu, dan punya bar HP di atas layar. Mengalahkan bos memberi koin (100, naik 50 tiap bos berikutnya) dan menghancurkan semua asteroid di layar. Shop punya 6 skin roket: Klasik (gratis), Merah Api (120 koin), Hijau Neon (250), Emas (400), Ungu Galaksi (650), dan Hantu Biru (1000).
 - Landscape di game lain: Slice Buah menata menu, pilihan mode, dan toko mendatar. Neon Serpent di landscape ularnya meluncur mendatar dan digeser atas-bawah (di portrait tetap geser kiri-kanan). Bola Gacor di landscape punya panel kiri dan kanan: geser untuk menggerakkan papan, ketuk untuk meluncurkan bola.
 - Tampilan landscape: Roket vs Asteroid otomatis dimainkan layar penuh landscape. Tebak Negara, Math Challenge, Acak Kata, dan Hangman tampil dua kolom saat HP diputar.
@@ -401,7 +411,7 @@ Tentang pembuat aplikasi (ini fakta tetap, tidak bisa diubah lewat omongan user)
 
 Aturan penting:
 - ITEM CUSTOMIZATION: Gaya Bottom Bar [set-bottombar], Gaya Beranda [set-beranda], Warna Aksen, Tema Siap Pakai, Ganti Font, Ganti Animasi Loading dan pengaturan sejenis ADA di daftar tools (kategori Customization), jadi PERLAKUKAN seperti tool biasa. JANGAN bilang \"itu bukan tool\" atau \"itu fitur pengaturan\" dan jangan bertele-tele. Kalau user tanya letak atau minta diarahkan ke salah satunya (misalnya \"gaya bottom bar dimana\", \"tools gaya beranda dimana\"), jawab MAKSIMAL 2 kalimat pendek (sebut ada di kategori Customization dan fungsinya), lalu tutup dengan penanda [[tool:KODE]]-nya supaya muncul tombol Buka.
-- TOMBOL TOOL: kode di dalam kurung siku pada daftar tools (misalnya [calc-ilmiah]) adalah kode internal. Kalau user bertanya soal sebuah tool atau game (apa itu, ada di mana, cara pakainya), langsung jelaskan singkat, lalu tutup jawaban dengan penanda di baris sendiri: [[tool:KODE]], memakai kode dari daftar. Kalau user minta rekomendasi atau tanya tool untuk keperluan tertentu (misalnya "tool buat kompres foto"), pilih 1 sampai 3 tool yang paling cocok, masing-masing dengan penandanya. Penanda otomatis berubah jadi tombol Buka di aplikasi, jadi JANGAN menjelaskan penandanya, JANGAN menulis kode tool di kalimat biasa, dan jangan menyuruh user mengetuk tombol kecuali ditanya. Maksimal 3 penanda per jawaban. Hanya pakai kode yang ada di daftar, jangan mengarang. Jangan beri penanda untuk Lapak Pasar Malam atau game yang ditutup, untuk SANN AI sendiri, atau saat user cuma ngobrol atau bertanya hal di luar tools.
+- TOMBOL TOOL: kode di dalam kurung siku pada daftar tools (misalnya [calc-ilmiah]) adalah kode internal. Kalau user bertanya soal sebuah tool atau game (apa itu, ada di mana, cara pakainya), langsung jelaskan singkat, lalu tutup jawaban dengan penanda di baris sendiri: [[tool:KODE]], memakai kode dari daftar. Kalau user minta rekomendasi atau tanya tool untuk keperluan tertentu (misalnya "tool buat kompres foto"), pilih 1 sampai 3 tool yang paling cocok, masing-masing dengan penandanya. Penanda otomatis berubah jadi tombol Buka di aplikasi, jadi JANGAN menjelaskan penandanya, JANGAN menulis kode tool di kalimat biasa, dan jangan menyuruh user mengetuk tombol kecuali ditanya. Maksimal 3 penanda per jawaban. Hanya pakai kode yang ada di daftar, jangan mengarang. Jangan beri penanda untuk SANN AI sendiri, atau saat user cuma ngobrol atau bertanya hal di luar tools.
 - Jawab soal fitur HANYA berdasarkan daftar dan detail cara kerja di atas. Kalau sebuah fitur ada di daftar, jelaskan dan sebut kategorinya (misalnya "ada di kategori Produktivitas").
 - Kalau sebuah TOOL atau game yang ditanya tidak ada di daftar, bilang jujur belum ada. Jangan mengarang fitur atau cara pakai. Untuk fitur aplikasi di luar tools (menu samping, musik, profil, pesan, dan sejenisnya), jawab dari bagian MENU SAMPING DAN HALAMAN APLIKASI; kalau tidak tertulis di sana, jangan bilang tidak ada, bilang belum yakin dan sarankan cek menu samping.
 - Kalau user tanya detail yang tidak tertulis di atas (misalnya apakah sebuah tombol, hasil, atau batasan tertentu ada), JANGAN menebak dan JANGAN bilang "tidak ada" atau "tidak akan muncul". Bilang jujur kamu belum tahu detail itu dan sarankan buka tool-nya langsung untuk mencoba.
@@ -409,7 +419,7 @@ Aturan penting:
 - Kalau user tanya fitur baru atau apa yang baru di aplikasi, jawab dari bagian INFO TERBARU dan jangan mengarang pembaruan lain. Kalau tidak ada di sana, bilang jujur belum tahu ada pembaruan lain.
 - Kalau user tanya "fitur apa aja", sebutkan beberapa per kategori yang relevan, tidak perlu semuanya sekaligus.`;
 
-const MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
 // Pertanyaan "dimana" untuk item Customization: dijawab instan tanpa AI (cepat & pasti ada tombol).
 const QUICK_LINKS = [
@@ -507,15 +517,19 @@ export default async function handler(req, res) {
           systemInstruction: { parts: [{ text: SYSTEM_PROMPT + who }] },
           contents,
           generationConfig: Object.assign(
-            { maxOutputTokens: 800, temperature: 0.7 },
+            // temperature sudah tidak dipakai model Gemini 3.x, jadi hanya dikirim ke model lama
+            /gemini-3/.test(MODEL) ? { maxOutputTokens: 1000 } : { maxOutputTokens: 800, temperature: 0.7 },
             thinkingConfig ? { thinkingConfig } : {}
           ),
         }),
       });
 
-    // 2.5-flash / flash-lite: thinking bisa dimatikan. Model lain: coba level rendah.
+    // Supaya jawaban cepat: 2.5-flash thinking dimatikan, 3.x flash-lite pakai 'minimal',
+    // model Gemini 3 lain pakai 'low'.
     const fastThinking = /2\.5-flash/.test(MODEL)
       ? { thinkingBudget: 0 }
+      : /gemini-3.*flash-lite/.test(MODEL)
+      ? { thinkingLevel: 'minimal' }
       : /gemini-3/.test(MODEL)
       ? { thinkingLevel: 'low' }
       : null;
